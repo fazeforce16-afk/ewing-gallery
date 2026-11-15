@@ -3,6 +3,7 @@ title,Title,
 creator,Creator,
 date,Date Created,
 description,Description,
+image_alt_text,Image Description,
 subject,Subjects,true
 location,Location
 latitude,Latitude

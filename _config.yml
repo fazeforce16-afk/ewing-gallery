@@ -14,7 +14,7 @@
 # on GitHub Pages it is your github repository's name prefixed with a /
 #baseurl: /collectionbuilder-gh 
 # location of code, the full url to your github repository
-source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
+# source-code: https://github.com/YOUR-USERNAME/ewing-gallery  (uncomment and fill in with your repo link)
 
 ##########
 # SITE SETTINGS
@@ -22,10 +22,10 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # title of site appears in banner
 title: Ewing Gallery 
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: a virtual gallery of the Art, Movement, and Disability exhibit
+tagline: A virtual gallery of the Art, Movement, and Disability exhibition
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "a virtual archive containing pieces from the Art, Movement, and Disability fall exhibit"
+description: "A digital collection of ten works from the Art, Movement, and Disability exhibition at UT Knoxville's Ewing Gallery, exploring how artists turn brains, bodies, and care into art."
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: VedantM
 

@@ -8,7 +8,7 @@ credits: true
 
 {% include feature/jumbotron.html objectid="04-Carousel" %}
 
-{% include feature/nav-menu.html sections="About the Exhibition;The Artists;Themes;How to Explore;Accessibility;Credits" %}
+{% include feature/nav-menu.html sections="About the Exhibition;The Artists;Themes;How to Explore;Accessibility;Rights and Fair Use;Use of AI;How to Cite;Credits" %}
 
 ## About the Exhibition
 
@@ -53,6 +53,18 @@ A collection about disability should be usable by disabled visitors. This revisi
 - **Higher-contrast text and link colors** that meet WCAG AA guidelines.
 - **Smaller image files** (about 85% smaller), so pages load faster on slow connections and mobile data.
 
+## Rights and Fair Use
+
+All artworks shown here are © their artists: Rebecca Kamen, SJ Fowler, Elizabeth Jameson, and the Cattywampus Puppet Council. The photos are my own, taken in the gallery during the exhibition. I share them for nonprofit, educational use only, at a size meant for study and not for reproduction. This site is a student project and is not affiliated with or endorsed by the artists or the Ewing Gallery. If you are one of the artists and would like an image removed, please contact me and I will take it down.
+
+## Use of AI
+
+I updated this site in December 2026 with help from AI tools. I used the UT AI Hub to plan the changes and fix the homepage banner, and Claude to help with the new design, the mobile layout, and the sections on rights, AI use, and citation on this page. I chose the changes and checked the results on the live site. My AI Use Log is submitted with the assignment.
+
+## How to Cite
+
+Mistry, Vedant. *Ewing Gallery: A Virtual Gallery of the Art, Movement, and Disability Exhibition*. 2026, fazeforce16-afk.github.io/ewing-gallery/.
+
 ## Credits
 
-Collection created by Vedant M. for DH 200 / ENGL 285 at the University of Tennessee, Knoxville. All artworks are © their artists. Images are used for educational purposes. The site is built with [CollectionBuilder-GH](https://collectionbuilder.github.io/) and hosted on GitHub Pages.
+Collection created by Vedant Mistry for DH 200 / ENGL 285 at the University of Tennessee, Knoxville. The site is built with [CollectionBuilder-GH](https://collectionbuilder.github.io/) and hosted on GitHub Pages.

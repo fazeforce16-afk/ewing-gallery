@@ -1,4 +1,76 @@
-/* 
-    Put your custom SCSS here! 
-    This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
+/*
+    Ewing Gallery custom styles: a quiet, gallery-like look.
+    Warm off-white walls, charcoal text, and the exhibition green as the accent.
 */
+
+$wall: #F7F5F0;
+$card: #FFFFFF;
+$ink: #1F2421;
+$muted: #5B6460;
+$green: #00703C;
+$green-soft: #E3EFE8;
+
+body {
+  background-color: $wall;
+  color: $ink;
+}
+
+h1, h2, h3, h4, .h1, .h2, .h3, .h4, .card-title {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  color: $ink;
+}
+h2 { margin-top: 1.5rem; }
+
+a { text-underline-offset: 3px; }
+
+// Header and navigation
+#title h1 a, #home-title-box h1 { font-family: "DM Serif Display", Georgia, serif; }
+.navbar {
+  background-color: $ink !important;
+  border-bottom: 3px solid $green;
+}
+.navbar .nav-link { color: #F3F0EA !important; font-weight: 500; letter-spacing: 0.02em; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #9FD3B5 !important; }
+
+// Home banner title box
+#home-title-box .bg-dark {
+  background-color: rgba(31, 36, 33, 0.72) !important;
+  padding: 1.25rem 1rem !important;
+}
+
+// Cards like wall labels
+.card {
+  background-color: $card;
+  border: 1px solid #E4E0D8;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(31, 36, 33, 0.06);
+}
+.card-header { background-color: $green-soft; border-bottom: none; }
+
+// Buttons and subject tags
+.btn { border-radius: 999px; }
+.btn-secondary, .btn-sm.btn-secondary {
+  background-color: $green-soft;
+  border-color: $green-soft;
+  color: $ink;
+}
+.btn-secondary:hover { background-color: $green; border-color: $green; color: #fff; }
+
+// Images: show whole artworks on a soft wall color
+.card-img-top, #imageCarousel img { object-fit: contain; }
+#imageCarousel { background-color: #2A302C !important; border-radius: 10px; }
+img.img-fluid { border-radius: 4px; }
+
+// Footer
+footer.bg-dark { background-color: $ink !important; border-top: 3px solid $green; }
+
+// Phones: bigger, easier-to-read text and roomier layout
+@media (max-width: 576px) {
+  body { font-size: 1.05rem; line-height: 1.6; }
+  #home-title-box h1 { font-size: 2.2rem; }
+  .navbar .nav-link { padding: 0.6rem 0.25rem; font-size: 1.05rem; }
+  .card-body { padding: 1rem; }
+  .btn { margin-bottom: 0.35rem; }
+  .table { font-size: 0.95rem; }
+}
